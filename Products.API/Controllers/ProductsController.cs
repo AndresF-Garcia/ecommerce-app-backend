@@ -1,7 +1,7 @@
 ﻿using Microsoft.AspNetCore.Mvc;
-using Products.API.Domain.Common;
 using Products.API.Domain.Entities;
 using Products.API.Domain.Services;
+using Shared;
 
 namespace Products.API.Controllers
 {

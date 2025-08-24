@@ -1,8 +1,8 @@
-﻿using Products.API.Domain.Common;
-using Products.API.Domain.Entities;
+﻿using Products.API.Domain.Entities;
 using Products.API.Domain.Entities.ExternalDtos;
 using Products.API.Domain.Repositories;
 using Products.API.Infrastructure.Mappers;
+using Shared;
 
 namespace Products.API.Infrastructure.Repositories
 {

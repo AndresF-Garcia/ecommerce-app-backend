@@ -1,5 +1,5 @@
-﻿using Products.API.Domain.Common;
-using Products.API.Domain.Entities;
+﻿using Products.API.Domain.Entities;
+using Shared;
 
 namespace Products.API.Domain.Services
 {

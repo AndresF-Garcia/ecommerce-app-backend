@@ -1,4 +1,10 @@
-﻿namespace Products.API.Domain.Common
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Shared
 {
     /// <summary>
     /// Representa un resultado paginado de una colección.
@@ -9,7 +15,7 @@
         /// <summary>
         /// Lista de elementos.
         /// </summary>
-        public IEnumerable<T> Items { get; set; }
+        public IEnumerable<T> Items { get; set; } = [];
 
         /// <summary>
         /// Número de la página actual.
