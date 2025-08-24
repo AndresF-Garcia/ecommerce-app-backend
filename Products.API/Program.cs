@@ -1,4 +1,5 @@
 using Products.API.Application.Services;
+using Products.API.Domain.Services;
 using Products.API.Domain.Repositories;
 using Products.API.Infrastructure.Repositories;
 
@@ -19,7 +20,7 @@ builder.Services.AddHttpClient<IProductRepository, ProductRepository>((sp, clien
 });
 
 // Services
-builder.Services.AddScoped<ProductService>();
+builder.Services.AddScoped<IProductService, ProductService>();
 
 
 var app = builder.Build();
