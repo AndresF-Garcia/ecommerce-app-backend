@@ -1,5 +1,6 @@
 {
   "Routes": [
+    //---------------------------Products-----------------------------
     {
       "DownstreamPathTemplate": "/api/products",
       "DownstreamScheme": "https",
@@ -24,6 +25,7 @@
       "UpstreamPathTemplate": "/products/{id}",
       "UpstreamHttpMethod": [ "Get" ]
     },
+    //---------------------------Orders-----------------------------
     {
       "DownstreamPathTemplate": "/api/orders",
       "DownstreamScheme": "https",
@@ -36,6 +38,19 @@
       "UpstreamPathTemplate": "/orders",
       "UpstreamHttpMethod": [ "GET", "POST" ]
     },
+    {
+      "DownstreamPathTemplate": "/api/orders/{id}",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 5002
+        }
+      ],
+      "UpstreamPathTemplate": "/orders/{id}",
+      "UpstreamHttpMethod": [ "GET"]
+    },
+    //---------------------------Customers-----------------------------
     {
       "DownstreamPathTemplate": "/api/customers",
       "DownstreamScheme": "https",
