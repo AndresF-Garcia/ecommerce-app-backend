@@ -15,7 +15,7 @@ namespace Products.API.Controllers
         /// <summary>
         /// Obtiene la lista de productos paginada.
         /// </summary>
-        /// <param name="pageNumber">Número de la página (1 en adelante).</param>
+        /// <param name="page">Número de la página (1 en adelante).</param>
         /// <param name="recordsPerPage">Cantidad de registros por página.</param>
         /// <returns>Lista paginada de productos.</returns>
         [HttpGet]
